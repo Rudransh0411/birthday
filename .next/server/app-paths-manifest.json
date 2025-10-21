@@ -1,0 +1,10 @@
+{
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/countdown/page": "app/countdown/page.js",
+  "/home/page": "app/home/page.js",
+  "/page": "app/page.js",
+  "/letter/page": "app/letter/page.js",
+  "/video/page": "app/video/page.js",
+  "/petal/page": "app/petal/page.js"
+}
